@@ -10,4 +10,6 @@ Smart contract engineer — I build on-chain systems in **Solidity**, **Rust**, 
 
 **Stack:** Solidity · Rust · Cairo · Move · TypeScript · Foundry
 
+**Music:** [My Last.fm profile](https://www.last.fm/user/dadadave80)
+
 ![Metrics](./github-metrics.svg)
